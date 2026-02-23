@@ -1,6 +1,3 @@
-# CYD-ESP32---GitHub-Sample-Codes-and-tutorials
-Sample Codes and step by step tutorial
-
 # TRIOE Node Interface v2.0.3 — CYD-ESP32
 
 **A touchscreen UI demo for the ESP32 Cheap Yellow Display (CYD), built for Parallax Edutech / TRIOE.**
